@@ -4,10 +4,12 @@
 - 🌱 I Completed MTech in Data Science from BITS, pilani.
 - 👀 Author @<a href="https://medium.com/@manthapavankumar11" taregt="_blank">Medium Articles</a>
 - 💞️ I’m looking to collaborate on any AI, Generative AI, Data Science, Cloud Technologies [Prefered Azure] & Full stack Development
+
+<!-- 
 - <h3 align="center" style='margin: 32px 4px 8px; font-size: 24px;'>
     Languages and Tools Known:
 </h3>
-<!-- <p align="center" style='margin: 16px 4px 32px;'>
+<p align="center" style='margin: 16px 4px 32px;'>
     <a href="https://angular.io/" target="_blank" rel="noreferrer">
         <img src="https://www.vectorlogo.zone/logos/angular/angular-icon.svg" alt="angular" width="40" height="40" style="background: #ffffff; border-radius: 5px; border: 1px solid #000000; margin: 0 2px; padding: 2px;" />
   </a>
